@@ -1,0 +1,94 @@
+{
+  "n_videos": 192,
+  "pulse": {
+    "live_shown": 0.6593749999999999,
+    "video_shown": 0.66953125,
+    "live_mae": 1.114603492008033,
+    "video_mae": 1.1245564166602733,
+    "clip_reported": 0.96875,
+    "clip_mae": 0.4445092873985735,
+    "clip_err_over_5": 0
+  },
+  "attacks_shown": {
+    "dark_noise": {
+      "live": 0.06458333333333334,
+      "video": 0.06458333333333334,
+      "clip_reported": 0.0
+    },
+    "head_bobbing_75bpm": {
+      "live": 0.19583333333333333,
+      "video": 0.1864583333333333,
+      "clip_reported": 0.041666666666666664
+    },
+    "light_flicker_72bpm": {
+      "live": 0.10104166666666665,
+      "video": 0.06666666666666667,
+      "clip_reported": 0.0
+    },
+    "static_photo": {
+      "live": 0.03541666666666667,
+      "video": 0.03541666666666667,
+      "clip_reported": 0.0
+    }
+  },
+  "by_tone": {
+    "I": {
+      "live_shown": 0.6671875,
+      "video_shown": 0.7,
+      "clip_reported": 1.0,
+      "clip_mae": 0.4383107773223833
+    },
+    "II": {
+      "live_shown": 0.6734375,
+      "video_shown": 0.6828125,
+      "clip_reported": 0.9375,
+      "clip_mae": 0.35018097922459834
+    },
+    "III": {
+      "live_shown": 0.675,
+      "video_shown": 0.68125,
+      "clip_reported": 1.0,
+      "clip_mae": 0.4261318517696573
+    },
+    "IV": {
+      "live_shown": 0.675,
+      "video_shown": 0.6765625,
+      "clip_reported": 1.0,
+      "clip_mae": 0.200488656277233
+    },
+    "V": {
+      "live_shown": 0.6578125,
+      "video_shown": 0.6656249999999999,
+      "clip_reported": 1.0,
+      "clip_mae": 0.78746802947918
+    },
+    "VI": {
+      "live_shown": 0.6078125000000001,
+      "video_shown": 0.6109374999999999,
+      "clip_reported": 0.875,
+      "clip_mae": 0.46059000015164997
+    }
+  },
+  "by_condition": {
+    "ideal": {
+      "live_shown": 0.6750000000000002,
+      "video_shown": 0.6979166666666666,
+      "clip_reported": 1.0
+    },
+    "lighting_change": {
+      "live_shown": 0.671875,
+      "video_shown": 0.6354166666666666,
+      "clip_reported": 1.0
+    },
+    "low_light": {
+      "live_shown": 0.6395833333333334,
+      "video_shown": 0.6635416666666666,
+      "clip_reported": 0.9583333333333334
+    },
+    "motion": {
+      "live_shown": 0.6510416666666667,
+      "video_shown": 0.6812499999999999,
+      "clip_reported": 0.9166666666666666
+    }
+  }
+}

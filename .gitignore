@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/sessions.csv
+data/.salt
+data/dp_budget.json
+eval_log.txt
+.streamlit/secrets.toml
